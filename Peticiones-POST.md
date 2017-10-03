@@ -8,5 +8,4 @@ Parámetros | Respuesta HTTPS | Respuesta Json | Respuesta si: id es incorrecto
 --|--|--|--
 **id:** Id del usuario.  
 **Especialidad:** Especialidad a la que pertenece.  
-**Coste:** Coste que tiene dicho doctor | CREATED(201) | BAD_REQUEST  
-{"error" = "VoteInvalidException"} 
+**Coste:** Coste que tiene dicho doctor | CREATED(201) | BAD_REQUEST {"error" = "VoteInvalidException"} 
