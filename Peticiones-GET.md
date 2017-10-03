@@ -2,6 +2,7 @@ Las siguientes peticiones GET están disponibles en nuestra API:
 
 # GET /doctor
 
+```get /doctor```
 
 Al realizar esta acción se obtiene como resultado todos los doctores disponibles.
 
