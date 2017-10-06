@@ -13,6 +13,6 @@ Parámetros | Respuesta HTTPS | Respuesta Json
 # GET /doctors/{id}/speciality
 
 Al realizar esta acción se obtiene como resultado la especialidad del doctor con dicho idç
-
+Parámetros | Respuesta HTTPS | Respuesta Json
 -- | -- | --
 -- | **OK (200)** |[{"speciality"="Cabecera"}]
