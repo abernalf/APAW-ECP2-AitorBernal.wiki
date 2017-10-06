@@ -10,8 +10,9 @@ Parámetros | Respuesta HTTPS | Respuesta Json
 -- | -- | --
 -- | **OK (200)** |[{"id"="1","speciality"="Cabecera","cost"="38.6"},{"id"="2","speciality"="Odontología","cost"="80.6"}]
 
-#GET /doctors/{id}/speciality
+# GET /doctors/{id}/speciality
 
-Al realizar esta acción se obtiene como resultado la especialidad del doctor con dicho id
+Al realizar esta acción se obtiene como resultado la especialidad del doctor con dicho idç
+
 -- | -- | --
 -- | **OK (200)** |[{"speciality"="Cabecera"}]
