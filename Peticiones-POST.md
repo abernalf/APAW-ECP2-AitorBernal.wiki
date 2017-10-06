@@ -1,4 +1,4 @@
-# POST /Doctor {id:Especialidad:coste}
+# POST /doctors {id:Especialidad:coste}
 
 Crea un nuevo doctor.
 
