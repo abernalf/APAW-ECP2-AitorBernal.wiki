@@ -1,6 +1,6 @@
 Las siguientes peticiones GET están disponibles en nuestra API:
 
-# GET /doctor
+# GET /doctors
 
 ```get /doctor```
 
