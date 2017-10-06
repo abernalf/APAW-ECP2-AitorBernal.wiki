@@ -12,7 +12,8 @@ Parámetros | Respuesta HTTPS | Respuesta Json
 
 # GET /doctors/{id}/speciality
 
-Al realizar esta acción se obtiene como resultado la especialidad del doctor con dicho idç
-Parámetros | Respuesta HTTPS | Respuesta Json
--- | -- | --
--- | **OK (200)** |[{"speciality"="Cabecera"}]
+Al realizar esta acción se obtiene como resultado la especialidad del doctor con dicho id
+
+Parámetros | Respuesta HTTPS | Respuesta Json | Respuesta en caso de error
+-- | -- | -- | --
+-- | **OK (200)** |[{"speciality"="Cabecera"}] | BAD_REQUEST(400) <br> {"error":"ThemeIdNotFoundException"}
