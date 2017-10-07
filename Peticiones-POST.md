@@ -6,4 +6,14 @@ Crea un nuevo doctor.
 
 Parámetros | Respuesta HTTPS | Respuesta Json | Respuesta si: id es incorrecto
 --|--|--|--
-**id:** Id del usuario. <br> **Especialidad:** Especialidad a la que pertenece. doctor | CREATED(201) | -- | **BAD_REQUEST** {"error" = "VoteInvalidException"} <br> {"error" = "DoctorIDInvalidException"} <br> {"error" = "DoctorSpecialityInvalidException"}
+**id:** Id del usuario. <br> **Especialidad:** Especialidad a la que pertenece. doctor | CREATED(201) | -- | **BAD_REQUEST** <br> {"error" = "DoctorIDInvalidException"} <br> {"error" = "DoctorSpecialityInvalidException"}
+
+# POST /appointments{id:Especialidad:coste}
+
+Crea una nueva cita.
+
+```post /doctor {1:"Paco Leon":"30-10-1995"}```
+
+Parámetros | Respuesta HTTPS | Respuesta Json | Respuesta si: id es incorrecto
+--|--|--|--
+**id:** Id de la cita. <br> **Paciente:** Nombre del paciente | CREATED(201) | -- | **BAD_REQUEST**  <br> {"error" = "AppointmenIDInvalidException"} 
