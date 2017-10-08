@@ -17,3 +17,13 @@ Al realizar esta acción se obtiene como resultado la especialidad del doctor co
 Parámetros | Respuesta HTTPS | Respuesta Json | Respuesta en caso de error
 -- | -- | -- | --
 -- | **OK (200)** |[{"speciality"="Cabecera"}] | BAD_REQUEST(400) <br> {"error":"ThemeIdNotFoundException"}
+
+# GET /appointments
+
+```get /appointments```
+
+Al realizar esta acción se obtiene como resultado todos las citas.
+
+Parámetros | Respuesta HTTPS | Respuesta Json
+-- | -- | --
+-- | **OK (200)** |[{"id"="1","patient"="Paco Perez","date"="30-10-1995"}]
