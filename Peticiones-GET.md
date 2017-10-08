@@ -16,7 +16,7 @@ Al realizar esta acción se obtiene como resultado la especialidad del doctor co
 
 Parámetros | Respuesta HTTPS | Respuesta Json | Respuesta en caso de error
 -- | -- | -- | --
--- | **OK (200)** |[{"speciality"="Cabecera"}] | BAD_REQUEST(400) <br> {"error":"ThemeIdNotFoundException"}
+-- | **OK (200)** |[{"speciality"="Cabecera"}] | BAD_REQUEST(400) <br> {"error":"DoctorIdNotFoundException"}
 
 # GET /appointments
 
@@ -27,3 +27,11 @@ Al realizar esta acción se obtiene como resultado todos las citas.
 Parámetros | Respuesta HTTPS | Respuesta Json
 -- | -- | --
 -- | **OK (200)** |[{"id"="1","patient"="Paco Perez","date"="30-10-1995"}]
+
+# GET /appointment/{id}/date
+
+Al realizar esta acción se obtiene como resultado la fecha de una cita concreta
+
+Parámetros | Respuesta HTTPS | Respuesta Json | Respuesta en caso de error
+-- | -- | -- | --
+-- | **OK (200)** |[{"date"="20-10-1995"}] | BAD_REQUEST(400) <br> {"error":"AppointmenIdNotFoundException"}
