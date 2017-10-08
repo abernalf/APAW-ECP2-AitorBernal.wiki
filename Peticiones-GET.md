@@ -11,7 +11,7 @@ Parámetros | Respuesta HTTPS | Respuesta Json
 -- | **OK (200)** |[{"id"="1","speciality"="Cabecera","cost"="38.6"},{"id"="2","speciality"="Odontología","cost"="80.6"}]
 
 # GET /doctors/{id}/speciality
-
+```get /doctor/1/speciality```
 Al realizar esta acción se obtiene como resultado la especialidad del doctor con dicho id
 
 Parámetros | Respuesta HTTPS | Respuesta Json | Respuesta en caso de error
@@ -29,7 +29,7 @@ Parámetros | Respuesta HTTPS | Respuesta Json
 -- | **OK (200)** |[{"id"="1","patient"="Paco Perez","date"="30-10-1995"}]
 
 # GET /appointment/{id}/date
-
+```get /appointment/1/date```
 Al realizar esta acción se obtiene como resultado la fecha de una cita concreta
 
 Parámetros | Respuesta HTTPS | Respuesta Json | Respuesta en caso de error
